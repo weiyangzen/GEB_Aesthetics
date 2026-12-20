@@ -1,7 +1,7 @@
 # GEB Aesthetics
 
 [![OpenClaw Skill](https://img.shields.io/badge/OpenClaw-Skill-purple)](https://openclaw.ai)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0%20(MIT%20No%20Claude)-crimson.svg)](LICENSE)
 
 > **Where Gödel, Escher, and Bach meet Creative AI**
 
@@ -123,7 +123,7 @@ Generated files are written to `output/micro-bundles/` with one publish envelope
 
 ## License
 
-MIT © Weiyang ([@weiyangzen](https://github.com/weiyangzen))
+**MIT + No Claude (`MITNC-1.0`, `LicenseRef-MITNC-1.0`)** © Weiyang ([@weiyangzen](https://github.com/weiyangzen)). See [`LICENSE`](LICENSE). Excludes Anthropic / Claude / Claude Code.
 
 ---
 
